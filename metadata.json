@@ -1,0 +1,6 @@
+{
+  "name": "AI Investment Research Agent",
+  "description": "An autonomous multi-stage AI research agent that analyzes company business models, financials, risks, and sentiment to make professional investment recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
